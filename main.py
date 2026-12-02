@@ -1,4 +1,5 @@
 import discord
+import os
 from discord.ext import commands
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -51,4 +52,4 @@ async def on_message(message):
         await message.channel.send(f"Hello {message.author.mention}! Nunu Bot aa gaya! 😂")
     await bot.process_commands(message)
 
-bot.run("YAHAN APNA TOKEN DAALNA")
+     bot.run(os.getenv("DISCORD_TOKEN"))
