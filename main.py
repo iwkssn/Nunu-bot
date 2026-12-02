@@ -52,4 +52,4 @@ async def on_message(message):
         await message.channel.send(f"Hello {message.author.mention}! Nunu Bot aa gaya! 😂")
     await bot.process_commands(message)
 
-     bot.run(os.getenv("DISCORD_TOKEN"))
+bot.run(os.getenv("DISCORD_TOKEN"))
